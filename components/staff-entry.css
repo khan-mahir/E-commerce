@@ -1,0 +1,41 @@
+.staff-entry {
+  position: fixed;
+  z-index: 20;
+  left: 20px;
+  bottom: 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid #d9dbec;
+  border-radius: 999px;
+  background: #f8f9ff;
+  color: #252b79;
+  box-shadow: 0 8px 24px #24297024;
+  font: 700 13px/1 system-ui, sans-serif;
+  text-decoration: none;
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.staff-entry:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px #24297035;
+}
+
+.staff-entry:focus-visible {
+  outline: 3px solid #6f72ff;
+  outline-offset: 3px;
+}
+
+.staff-entry svg {
+  width: 17px;
+  height: 17px;
+}
+
+@media (max-width: 600px) {
+  .staff-entry {
+    left: 12px;
+    bottom: 12px;
+  }
+}
